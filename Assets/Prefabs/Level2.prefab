@@ -2905,7 +2905,7 @@ MonoBehaviour:
   chassisVisual: {fileID: 1443227074951320351}
   turretPivot: {fileID: 6294890423314316442}
   aimCamera: {fileID: 0}
-  projectilePrefab: {fileID: 6417041651186808503, guid: fdfeeb95c1c36c245acadc198a73fff3, type: 3}
+  projectilePrefab: {fileID: 6417041651186808503, guid: d62d0fad0bac2b948846d54b32652bcb, type: 3}
   firePoint: {fileID: 4765167615854701799}
   projectileSpeed: 12
   maxActiveProjectiles: 5

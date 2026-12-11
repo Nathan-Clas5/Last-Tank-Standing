@@ -504,12 +504,12 @@ MonoBehaviour:
   targetHeight: 0.6
   turretPivot: {fileID: 9113840470324487806}
   turretTurnSpeed: 90
-  moveSpeed: 10
+  moveSpeed: 14
   directionChangeInterval: 2
   wallCheckDistance: 2
   firePoint: {fileID: 7710279459237770755}
   projectilePrefab: {fileID: 8389885316394032084, guid: 0d2c16f91eb53684980cb34bb1268583, type: 3}
-  projectileSpeed: 48
+  projectileSpeed: 36
   fireCooldown: 1.5
   aimTolerance: 8
   maxActiveProjectiles: 2

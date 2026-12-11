@@ -733,7 +733,7 @@ MonoBehaviour:
   targetHeight: 0.6
   turretPivot: {fileID: 4175361579223406023}
   turretTurnSpeed: 90
-  moveSpeed: 8
+  moveSpeed: 9
   directionChangeInterval: 2
   wallCheckDistance: 2
   firePoint: {fileID: 3209776756071482810}
